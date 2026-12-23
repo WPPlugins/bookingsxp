@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "bookingsxp/widget",
+	"version": "1.1.0",
+	"title": "BookingsXP booking widget",
+	"category": "widgets",
+	"icon": "calendar-alt",
+	"description": "Show your Microsoft Bookings page as a booking widget, popup button or floating button.",
+	"keywords": [
+		"booking",
+		"appointment",
+		"microsoft bookings",
+		"schedule",
+		"calendar"
+	],
+	"textdomain": "bookingsxp",
+	"attributes": {
+		"widget": { "type": "string", "default": "" },
+		"url": { "type": "string", "default": "" },
+		"mode": {
+			"type": "string",
+			"enum": ["inline", "popup", "floating"],
+			"default": "inline"
+		},
+		"buttonText": { "type": "string", "default": "" },
+		"locale": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"]
+	},
+	"editorScript": "file:./index.js"
+}
